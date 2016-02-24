@@ -7,7 +7,7 @@
 * `dim:<dimensionID>`
 * `chance:<probalitiy>`
 
-### Some definition 
+### Some definition:
 * `<modid> := <string>`
 * `<blockName> := <string>`
 * `<damageValue> := "*" | <integer> "-" <integer> | <integer>`
@@ -17,20 +17,20 @@
 * `<dimensionID> := <integer>`
 * `<probalitiy> := <double>`
 
-### Operators
+### Operators:
 * `not := "~" | "!"`
 * `and := "&" | "&&"`
 * `or := "|" | "||"`
 * `parentheses := "(" | ")"`
 
-### Use as whitelist
+### Use as whitelist:
 If the first character of any rule is "-", the rule will be treated as whitelist.
 
 For example, "-block:minecraft:log:0" allows mob spawning on oak logs.
 
 The rules are applied one by one, if there is conflict between blacklist and whitelist, the latter rule will override the former rule.
 
-### Sample Usage
+### Sample Usage:
 * `woodlogs`
 * `block:minecraft:brown_mushroom_block || block:minecraft:red_mushroom_block`
 * `-block:minecraft:log:0`
@@ -42,7 +42,7 @@ The rules are applied one by one, if there is conflict between blacklist and whi
 * `<damageValue>` is the damage of ItemBlock, not the block metadata stored in chunks. So, you can not use "minecraft:log:4" to specify a horizontal oak log.
 * `<mobClassName>` is the SimpleClassName of mobs in Java.
 
-### mobClassName of vanilla mobs
+### mobClassName of vanilla mobs:
 * EntityBlaze
 * EntityCaveSpider
 * EntityCreeper
