@@ -38,11 +38,11 @@ The rules are applied one by one, if there is conflict between blacklist and whi
 * `-block:minecraft:log:0`
 * `woodlogs & !mob:EntityCreeper`  # Stop mob spawning on trees except for creepers.
 * `dim:1 & chance:0.95`            # Greatly reduce the chance of spawning Enderman in "The End" dimension.
-* `material:wood & mobtype:monster` # Hostile mobs will not spawn in your house anymore! (If the floor is made out of wooden blocks, e.g. planks, wooden slabs, bookcase, etc.)
+* `material:wood & mobtype:monster` # Hostile mobs will not spawn in your house anymore! (If your house is made out of wooden blocks, e.g. planks, wooden slabs, bookcase, etc.)
 
 ### Other note:
-* `<damageValue>` is the damage of ItemBlock, not the block metadata stored in chunks. So, you can not use "minecraft:log:4" to specify a horizontal oak log.
-* `<mobClassName>` is the SimpleClassName of mobs in Java. Though it also support some shortcuts like just "creeper", but I suggest you to use the SimpleClassName.
+* `<damageValue>` is the damage of ItemBlock, not the block metadata/state stored in chunks. So, you can not use "minecraft:log:4" to specify a horizontal oak log.
+* `<mobClassName>` is the SimpleClassName of mobs in Java code. Though it also support some alias like just "creeper", but I suggest you to use the SimpleClassName.
 
 ### SimpleClassName of vanilla mobs:
 * EntityBlaze
