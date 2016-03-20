@@ -2,8 +2,8 @@
 * `woodlogs`
 * `block:<modid>:<blockName>[:<damageValue>]`
 * `position:<range>,<range>,<range>`
-* `material:<materialName>`
-* `mob:<mobClassName>`
+* `material:<blockMaterialName>`
+* `mob:<mobSimpleClassName>`
 * `mobtype:<mobType>`
 * `dim:<dimensionID>`
 * `chance:<probalitiy>`
@@ -13,8 +13,8 @@
 * `<blockName> := <string>`
 * `<damageValue> := <range>`
 * `<range> := "*" | <integer> | <integer> "-" <integer>`
-* `<materialName> := <string>`
-* `<mobClassName> := <string>`
+* `<blockMaterialName> := <string>`
+* `<mobSimpleClassName> := <string>`
 * `<mobType> := "monster" | "animal" | "ambient" | "water"`
 * `<dimensionID> := <integer>`
 * `<probalitiy> := <double>`
@@ -42,7 +42,7 @@ The rules are applied one by one, if there is conflict between blacklist and whi
 
 ### Other note:
 * `<damageValue>` is the damage of ItemBlock, not the block metadata/state stored in chunks. So, you can not use "minecraft:log:4" to specify a horizontal oak log.
-* `<mobClassName>` is the SimpleClassName of mobs in Java code. Though it also support some alias like just "creeper", but I suggest you to use the SimpleClassName.
+* `<mobSimpleClassName>` is the SimpleClassName() in Java code. Though it also support some alias like just "creeper", but I suggest you to use the SimpleClassName.
 
 ### SimpleClassName of vanilla mobs:
 * EntityBlaze
