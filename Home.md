@@ -42,7 +42,7 @@ The rules are applied one by one, if there is conflict between blacklist and whi
 
 ### Other note:
 * `<damageValue>` is the damage of ItemBlock, not the block metadata/state stored in chunks. So, you can not use "minecraft:log:4" to specify a horizontal oak log.
-* `<mobSimpleClassName>` is the SimpleClassName() in Java code. Although it also supportS some alias like "creeper", but I suggest you to use the SimpleClassName.
+* `<mobSimpleClassName>` is the SimpleClassName() in Java code. Although it also supports some alias like "creeper", but I suggest you to use the SimpleClassName.
 
 ### SimpleClassName of vanilla mobs:
 * EntityBlaze
