@@ -1,6 +1,7 @@
 ### List of available tags in "blacklistRules":
 * `woodlogs`
 * `block:<modid>:<blockName>[:<damageValue>]`
+* `position:<range>,<range>,<range>`
 * `material:<materialName>`
 * `mob:<mobClassName>`
 * `mobtype:<mobType>`
@@ -10,7 +11,8 @@
 ### Some definition:
 * `<modid> := <string>`
 * `<blockName> := <string>`
-* `<damageValue> := "*" | <integer> "-" <integer> | <integer>`
+* `<damageValue> := <range>`
+* `<range> := "*" | <integer> | <integer> "-" <integer>`
 * `<materialName> := <string>`
 * `<mobClassName> := <string>`
 * `<mobType> := "monster" | "animal" | "ambient" | "water"`
@@ -40,9 +42,9 @@ The rules are applied one by one, if there is conflict between blacklist and whi
 
 ### Other note:
 * `<damageValue>` is the damage of ItemBlock, not the block metadata stored in chunks. So, you can not use "minecraft:log:4" to specify a horizontal oak log.
-* `<mobClassName>` is the SimpleClassName of mobs in Java.
+* `<mobClassName>` is the SimpleClassName of mobs in Java. Though it also support some shortcuts like just "creeper", but I suggest you to use the SimpleClassName.
 
-### mobClassName of vanilla mobs:
+### SimpleClassName of vanilla mobs:
 * EntityBlaze
 * EntityCaveSpider
 * EntityCreeper
