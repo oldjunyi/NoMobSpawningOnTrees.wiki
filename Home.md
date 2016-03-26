@@ -6,7 +6,7 @@
 * `mob:<mobSimpleClassName>`
 * `mobtype:<mobType>`
 * `dim:<dimensionID>`
-* `chance:<probalitiy>`
+* `chance:<probability>`
 
 ### Some definition:
 * `<modid> := <string>`
@@ -17,7 +17,7 @@
 * `<mobSimpleClassName> := <string>`
 * `<mobType> := "monster" | "animal" | "ambient" | "water"`
 * `<dimensionID> := <integer>`
-* `<probalitiy> := <double>`
+* `<probability> := <double>`
 
 ### Operators:
 * `not := "~" | "!"`
