@@ -13,7 +13,7 @@
 ### Detailed Definition
 * `<modID> := <string>` # Case sensitive
 * `<blockName> := <string>` # Case sensitive
-* `<damageValue> := <range>` # The damage of ItemBlock, not the block metadata/state. That means you can use "minecraft:log:1" to specify spruce logs, but you can not use "minecraft:log:5" to specify horizontal spruce logs
+* `<damageValue> := <range>` # The damage of ItemBlock, not the block metadata/state. That means you can use "minecraft:log:1" to specify any spruce logs, but you can not use "minecraft:log:5" to specify horizontal spruce logs
 * `<range> := "*" | <integerNumber> | <integerNumber> "-" <integerNumber>`
 * `<blockMaterialName> := <string>` # Case sensitive
 * `<mobName> := <string>` # Case insensitive & remove space character
