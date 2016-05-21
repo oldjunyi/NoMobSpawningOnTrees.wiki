@@ -93,10 +93,10 @@ You can use "biome", "biometype", "mob", "weight", "count" tags in spawning entr
 ```php
 # The chance of this spawning entry being selected.
 # The weights of zombies / skeletons / creepers / spiders in vanilla are both 100
-weight = integer
+"weight" ":" integer
 
 # The size of spawning group. In vanilla it is 4-4
-count = range
+"count" ":" range
 ```
 
 ### Using Whitelist
