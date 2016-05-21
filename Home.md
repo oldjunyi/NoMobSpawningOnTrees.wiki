@@ -82,7 +82,7 @@ not = "~" | "!"
 parentheses = "(" | ")"
 ```
 
-### Adding/Overriding spawning entries
+### Adding/Overriding Spawning Entries
 If the first character of any rule is "@", the rule will be treated as a spawning entry. The format is:
 
 ```php
@@ -99,14 +99,14 @@ weight = integer
 count = range
 ```
 
-### Using whitelist
+### Using Whitelist
 If the first character of any rule is "-", the rule will be treated as a whitelist.
 
 For example, if you put "-block:minecraft:log:0" after "woodlogs", then mobs can spawn on oak logs.
 
 The rules are applied line by line, if there is conflict between blacklist and whitelist, the latter rule will override the former rule.
 
-### Something you may need
+### Something You May Need
 List of biome types
 
 List of vanilla biome ID and names
