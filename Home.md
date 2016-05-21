@@ -17,7 +17,7 @@ biome: plains
 @biometype:SANDY, mob:Ghast, mob:PigZombie, weight:300
 ```
 
-### Available Tags/Filters in "blacklistRules"
+### Available Tags in "blacklistRules"
 ```php
 "woodlogs"
 "block" ":" modID ":" blockName [ ":" damageValue ]
