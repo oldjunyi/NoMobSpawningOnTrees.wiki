@@ -91,7 +91,7 @@ If the first character of any rule is "@", the rule will be treated as a spawnin
 
 You can use "biome", "biometype", "mob", "weight", "count" tags in spawning entry. The format of "biome", "biometype", "mob" have been explained before, the others are:
 ```php
-# The chance of this spawning entry being selected.
+# The weighted chance of this spawning entry being selected
 # The weights of zombies / skeletons / creepers / spiders in vanilla are both 100
 "weight" ":" integer
 
