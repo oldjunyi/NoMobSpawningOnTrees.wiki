@@ -103,6 +103,10 @@ count = range
 If the first character of any rule is "-", the rule will be treated as a whitelist.
 
 For example, if you put "-block:minecraft:log:0" after "woodlogs", then mobs can spawn on oak logs.
+```php
+woodlogs
+-block:minecraft:log:0
+```
 
 The rules are applied line by line, if there is conflict between blacklist and whitelist, the latter rule will override the former rule.
 
