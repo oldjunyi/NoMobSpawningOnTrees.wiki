@@ -110,7 +110,7 @@ woodlogs
 
 The rules are applied line by line, if there is conflict between blacklist and whitelist, the latter rule will override the former rule.
 
-### Something You May Need
+### Something You May Need (To be done)
 List of biome types
 
 List of vanilla biome ID and names
