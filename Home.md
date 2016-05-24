@@ -23,7 +23,7 @@ biome: plains
 "block" ":" modID ":" blockName [ ":" damageValue ]
 "position" ":" range "," range "," range
 "material" ":" blockMaterialName
-"mob" ":" mobName | mobFullName | mobClassName
+"mob" ":" (mobName | mobFullName | mobClassName)
 "mobtype" ":" ("monster" | "animal" | "ambient" | "water")
 "dim" ":" (dimensionID | dimensionName)
 "chance" ":" probability
