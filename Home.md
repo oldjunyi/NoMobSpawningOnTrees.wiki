@@ -43,12 +43,12 @@ mobFullName = modID "." mobName # (for vanilla mobs, mobFullName is just the mob
 # tag for mob type
 "mobtype" ":" ("monster" | "animal" | "ambient" | "water")
 
-# tag for dimension, dimensionID is the integer ID of the dimension
+# tag for dimension, dimensionID is the integer ID of the dimension.
 # dimensionName is a case insensitive string removing space characters.
 # Example, "dim:theEnd"
 "dim" ":" (dimensionID | dimensionName)
 
-# tag for random chance (for this rule to be considered)
+# tag for random chance (for this rule to be considered).
 # probability is a real number from 0.0 to 1.0
 "chance" ":" probability
 
@@ -65,10 +65,10 @@ mobFullName = modID "." mobName # (for vanilla mobs, mobFullName is just the mob
 moonPhaseName = "fullmoon" | "waninggibbous" | "lastquarter" | "waningcrescent"
               | "newmoon" | "waxingcrescent" | "firstquarter" | "waxinggibbous"
 
-# tag for the game tick in a day, range from 0 to 23999
+# tag for the game tick in a day, range from 0 to 23999.
 "daytime" ":" range
 
-# tag for the light level, can specify the light type (mixed / sky / block)
+# tag for the light level, can specify the light type (mixed / sky / block).
 "light" ":" range ["," lightType]
 lightType = "mixed" | "sky" | "block"
 ```
