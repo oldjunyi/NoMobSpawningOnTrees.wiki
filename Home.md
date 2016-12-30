@@ -1,13 +1,13 @@
 ## Examples
 First, let me show some examples for you:
 ```php
-# Stop mob spawning on trees except for spiders
+# Stop mob spawning on trees except for spiders.
 woodlogs & !mob:spider
 
-# Greatly reduce the chance of spawning Enderman in "The End" dimension
+# Greatly reduce the chance of spawning Enderman in "The End" dimension.
 dim:TheEnd & chance:0.95
 
-# Hostile mobs will not spawn in your wooden house anymore
+# Hostile mobs will not spawn in your wooden house anymore.
 material:wood & mobtype:monster
 
 # Peaceful plains. Enjoy!
@@ -22,18 +22,21 @@ biome: plains
 # tag for wood logs.
 "woodlogs"
 
-# tag for the mob spawn position (feet position), all integers in the config file should not exceeds 9 digits.
+# tag for the mob spawn position (feet position),
+# all integers in the config file should not exceeds 9 digits.
 "position" ":" range "," range "," range
 range = "*" | integer | integer "-" integer
 
 # tag for the spawn block, damageValue is a range type.
 "block" ":" modID ":" blockName [ ":" damageValue ]
 
-# tag for the material of spawn block. For example, "material:WOOD" includes wood logs / planks / stairs, etc.
+# tag for the material of spawn block.
+# For example, "material:WOOD" includes wood logs / planks / stairs, etc.
 "material" ":" blockMaterialName
 
-# tag for mob, mobName is a case insensitive string removing space characters. For example, "mob:zombie"
-# mobClassName is name of Java class file. For example, "mob:EntityCreeper"
+# tag for mob, mobName is a case insensitive string removing space characters.
+# mobClassName is name of Java class file.
+# Example, "mob:zombie | mob:EntityCreeper".
 "mob" ":" (mobName | mobFullName | mobClassName)
 mobFullName = modID "." mobName # (for vanilla mobs, mobFullName is just the mobName)
 
@@ -41,7 +44,8 @@ mobFullName = modID "." mobName # (for vanilla mobs, mobFullName is just the mob
 "mobtype" ":" ("monster" | "animal" | "ambient" | "water")
 
 # tag for dimension, dimensionID is the integer ID of the dimension
-# dimensionName is a case insensitive string removing space characters. For example, "dim:theEnd"
+# dimensionName is a case insensitive string removing space characters.
+# Example, "dim:theEnd"
 "dim" ":" (dimensionID | dimensionName)
 
 # tag for random chance (for this rule to be considered)
@@ -49,7 +53,8 @@ mobFullName = modID "." mobName # (for vanilla mobs, mobFullName is just the mob
 "chance" ":" probability
 
 # tag for biome, biomeID is the integer ID of the biome.
-# biomeName is a case insensitive string removing space characters. For example, "biome:BirchForestM"
+# biomeName is a case insensitive string removing space characters.
+# Example: "biome:BirchForestM"
 "biome" ":" (biomeID | biomeName)
 
 # tag for biome type. For example, "biometype:SANDY"
