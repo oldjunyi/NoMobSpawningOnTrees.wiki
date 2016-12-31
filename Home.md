@@ -19,56 +19,56 @@ biome: plains
 
 ## Available Tags in "blacklistRules"
 ```php
-# tag for wood logs.
+# Tag for wood logs.
 "woodlogs"
 
-# tag for the mob spawn position (feet position),
-# all integers in the config file should not exceeds 9 digits.
+# Tag for the mob spawn position (feet position),
+# all integers in the config file should not exceed 9 digits.
 "position" ":" range "," range "," range
 range = "*" | integer | integer "-" integer
 
-# tag for the spawn block, damageValue is a range type.
+# Tag for the spawn block, damageValue is a range type.
 "block" ":" modID ":" blockName [ ":" damageValue ]
 
-# tag for the material of spawn block.
+# Tag for the material of spawn block.
 # For example, "material:WOOD" includes wood logs / planks / stairs, etc.
 "material" ":" blockMaterialName
 
-# tag for mob, mobName is a case insensitive string removing space characters.
+# Tag for mob, mobName is a case insensitive string removing space characters.
 # mobClassName is name of Java class file.
-# Example, "mob:zombie | mob:EntityCreeper".
+# Example: "mob:zombie | mob:EntityCreeper".
 "mob" ":" (mobName | mobFullName | mobClassName)
 mobFullName = modID "." mobName # (for vanilla mobs, mobFullName is just the mobName)
 
-# tag for mob type
+# Tag for mob type
 "mobtype" ":" ("monster" | "animal" | "ambient" | "water")
 
-# tag for dimension, dimensionID is the integer ID of the dimension.
+# Tag for dimension, dimensionID is the integer ID of the dimension.
 # dimensionName is a case insensitive string removing space characters.
-# Example, "dim:theEnd"
+# Example: "dim:theEnd"
 "dim" ":" (dimensionID | dimensionName)
 
-# tag for random chance (for this rule to be considered).
+# Tag for random chance (for this rule to be considered).
 # probability is a real number from 0.0 to 1.0
 "chance" ":" probability
 
-# tag for biome, biomeID is the integer ID of the biome.
+# Tag for biome, biomeID is the integer ID of the biome.
 # biomeName is a case insensitive string removing space characters.
 # Example: "biome:BirchForestM"
 "biome" ":" (biomeID | biomeName)
 
-# tag for biome type. For example, "biometype:SANDY"
+# Tag for biome type. For example, "biometype:SANDY"
 "biometype" ":" biometypeName
 
-# tag for the moon phase, can use a range number from 0 to 7, or use a moon phase name.
+# Tag for the moon phase, can be a range number from 0 to 7, or a moon phase name.
 "moonphase" ":" (moonPhaseName | range)
 moonPhaseName = "fullmoon" | "waninggibbous" | "lastquarter" | "waningcrescent"
               | "newmoon" | "waxingcrescent" | "firstquarter" | "waxinggibbous"
 
-# tag for the game tick in a day, range from 0 to 23999.
+# Tag for the game tick in a day, range from 0 to 23999.
 "daytime" ":" range
 
-# tag for the light level, can specify the light type (mixed / sky / block).
+# Tag for the light level, can specify the light type (mixed / sky / block).
 "light" ":" range ["," lightType]
 lightType = "mixed" | "sky" | "block"
 ```
