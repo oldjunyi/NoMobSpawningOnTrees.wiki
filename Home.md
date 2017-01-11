@@ -113,4 +113,4 @@ The rules are applied line by line, if there is conflict between blacklist and w
 ### How to decrease the spawn rate for some mobs, while increase the spawn rate for other mobs?
 Increase the overall spawn rate (set the extraSpawningTries), then use the black list rule and the "chance" tag to reduce the spawn rate for some mobs.
 ### Can I check whether the syntax of my rules are correct?
-Check the console or your game log file, search for the log output tagged with "[nmsot]". If there is no warning or error, OK, your black list rules are successfully loaded without syntax error.
+Check the console or your game log file, search for the log output tagged with "[nmsot]" or "[nmsot/nmsot]". If there is no warning or error, OK, your black list rules are successfully loaded without syntax error.
